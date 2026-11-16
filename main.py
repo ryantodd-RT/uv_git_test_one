@@ -3,6 +3,7 @@ def main():
     print("I am changing this file in the my-branch branch of uv-git-test-one repo")
     print("this is the 2nd commit to my-branch of main.py")
     print("this is the 3nd commit to my-branch of main.py")
+    print("this is the 1st commit of main.py on main after the merging the changes from my-branch")
 
 
 if __name__ == "__main__":
